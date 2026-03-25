@@ -1,0 +1,30 @@
+fun main() {
+    var x = 300
+    var y = 5
+
+    //Arithmetic Operators
+    println(x + y)
+    println(x - y)
+    println(x * y)
+    println(x / y)
+    println(x % y)
+
+    //Comparison Operators
+    println(x < y)
+    println(x > y)
+    println(x == y)
+    println(x <= y)
+    println(x >= y)
+    println(x != y)
+
+    //Assignment Operators
+    var number = 10
+    println(number)
+    number += 3
+    println(number)
+
+    //Logical Operators: && - and , || - or , ! - not ,
+    println(400 > 200 && 50 == 25)
+    println(400 > 200 || 50 == 25)
+    println(!(400 > 200 || 50 == 25))
+}
